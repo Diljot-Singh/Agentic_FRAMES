@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-google-genai
+langchain-openai
+langchain-cohere
+langchain-community
+tavily-python
+datasets
+python-dotenv
